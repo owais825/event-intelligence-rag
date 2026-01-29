@@ -1,0 +1,10 @@
+langchain
+langgraph
+langchain-community
+langchain_huggingface
+langchain-groq
+sentence-transformers
+faiss-cpu
+rank-bm25
+pandas
+python-dotenv
