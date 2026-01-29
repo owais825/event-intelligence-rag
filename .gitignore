@@ -14,5 +14,6 @@ event/
 .DS_Store
 Thumbs.db
 
-# Data (optional – comment out if you want to upload CSV)
+# Data (ignore raw CSVs)
 data/*.csv
+
